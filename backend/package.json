@@ -1,0 +1,35 @@
+{
+  "name": "movie-recomendation-ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "tsx server.ts",
+    "dev": "nodemon --watch . --ext ts,tsx,js --exec tsx server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.2.1",
+    "@langchain/google": "^0.2.1",
+    "@langchain/openai": "^1.5.3",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "i": "^0.3.7",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.3",
+    "npm": "^11.18.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.0",
+    "nodemon": "^3.1.14",
+    "tsx": "^4.23.0",
+    "typescript": "^6.0.3"
+  }
+}
